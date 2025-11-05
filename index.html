@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML5 API Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>HTML5 API Demo</h1>
+
+  <section id="controls">
+    <select id="dataType">
+      <option value="users">Пользователи</option>
+      <option value="posts">Посты</option>
+    </select>
+    <button id="loadBtn">Загрузить данные</button>
+  </section>
+
+  <section id="output"></section>
+
+  <hr>
+  <section id="chat">
+    <h2>WebSocket Чат</h2>
+    <div id="messages"></div>
+    <input type="text" id="msgInput" placeholder="Введите сообщение...">
+    <button id="sendBtn">Отправить</button>
+  </section>
+
+  <hr>
+  <section id="sse">
+    <h2>Server-Sent Events (Обновления)</h2>
+    <div id="events"></div>
+  </section>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
